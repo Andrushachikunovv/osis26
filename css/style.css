@@ -1,0 +1,151 @@
+:root {
+    --dark: #19191B;
+    --gray: #696871;
+    --purple: #5454d4;
+    --orange: #ff7143;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    font-family: "DM Sans", sans-serif;
+}
+
+.shapka{
+    padding: 30px 0 30px 0;
+}
+
+.header_container, .hero_container {
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.header_container_nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_list {
+    display: flex;
+    justify-content: space-between ;
+    gap: 49px;
+    align-items: center;
+    text-decoration: none;
+}
+
+
+.header_list-link {
+    text-decoration: none;
+    color: var(--gray);
+ 
+}
+
+.header_list-item .active{
+    color: var(--dark);
+    border-bottom: 2px solid var(--purple);
+    padding-bottom: 10px;
+}
+
+
+
+.header_list-item {
+    list-style: none;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0,47;
+}
+
+.header_list-link:hover {
+    color: var(--dark);
+}
+
+.header_button{
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0,53px;
+    color: white;
+    padding: 19px 57px;
+    background-color: var(--orange);
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.header_button:hover{
+    opacity: 85%;
+}
+.hero{
+    padding-block: 70px;
+}
+
+
+.hero_container{
+    position: relative;
+
+}
+
+.hero_image{
+    position: absolute;
+    top: 0;
+    right: -75px;
+}
+
+.hero_title{
+    font-family: "DM Sans", sans-serif;
+    color: #19191B;
+    font-weight: bold;
+    font-size: 80;
+    letter-spacing: -2,5px;
+    line-height: 77px;
+    color: #19191B;
+}
+.hero_desc{
+    font-family: "Mulish", sans-serif;
+    line-height: 30px;
+    letter-spacing: -0,63px;
+    font-size: 20px;
+    color: var(--gray);
+    margin-top: 30px;
+}
+
+.hero_buttons{
+    margin-top: 50px;
+    display: flex;
+    gap: 40px;
+}
+.hero_button_pro{
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0,53px;
+    color: white;
+    padding: 19px 57px;
+    background-color: var(--purple);
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.hero_button_pro:hover{
+    opacity: 85%;
+}
+
+.hero_scroll{
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e7e7e7;
+}
+
+.hero_content{
+    max-width: 423px;
+    padding-block: 92px;
+}
+
+
+
